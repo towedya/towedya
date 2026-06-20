@@ -1,0 +1,65 @@
+[
+  {
+    "id": "bbb",
+    "name": "Better Business Bureau",
+    "icon": "📋",
+    "description": "Primary source for complaint counts, ratings, and resolution status. All leaderboard numbers are pulled directly from BBB via API.",
+    "dataProvided": "Complaint counts, BBB rating (A+ to F), resolution status, customer reviews",
+    "status": "active",
+    "url": "https://www.bbb.org/search"
+  },
+  {
+    "id": "courtlistener",
+    "name": "CourtListener / RECAP",
+    "icon": "⚖️",
+    "description": "Free federal court record archive. Used to verify class action filings and case numbers referenced in the leaderboard.",
+    "dataProvided": "Federal lawsuit filings, case numbers, class action status, settlement records",
+    "status": "active",
+    "url": "https://www.courtlistener.com/"
+  },
+  {
+    "id": "ky-courts",
+    "name": "KYeCourts",
+    "icon": "🔵",
+    "description": "Kentucky state court records. Used to verify case numbers for state-level lawsuits — including Jefferson Circuit Court filings.",
+    "dataProvided": "State case filings, judgments, circuit court records",
+    "status": "active",
+    "url": "https://kycourts.gov"
+  },
+  {
+    "id": "cfpb",
+    "name": "CFPB Complaint Database",
+    "icon": "🏛️",
+    "description": "Federal complaint database covering financial products. Towing companies are not regulated by CFPB — this source tracks complaints where towing is mentioned in auto-loan or repossession narratives only.",
+    "dataProvided": "Complaint narratives referencing towing (indirect — financial products only)",
+    "status": "limited",
+    "url": "https://consumerfinance.gov/data-research/consumer-complaints/"
+  },
+  {
+    "id": "state-licensing",
+    "name": "State Licensing & KYTC",
+    "icon": "🪪",
+    "description": "Kentucky Transportation Cabinet rate sheets and licensing records. Pipeline in progress via public records requests.",
+    "dataProvided": "License status, filed rate sheets, compliance records",
+    "status": "coming-soon",
+    "url": "https://drive.ky.gov"
+  },
+  {
+    "id": "state-ag",
+    "name": "KY Attorney General",
+    "icon": "📜",
+    "description": "Consumer complaints filed with the Kentucky AG's Consumer Protection Division. Accessible via public records request.",
+    "dataProvided": "Complaint volumes, enforcement actions, consent decrees",
+    "status": "coming-soon",
+    "url": "https://www.ag.ky.gov"
+  },
+  {
+    "id": "fmcsa",
+    "name": "FMCSA SaferWeb",
+    "icon": "🚛",
+    "description": "Federal Motor Carrier Safety Administration carrier lookup. Useful for verifying towing company registration status and safety violations.",
+    "dataProvided": "Carrier registration, safety ratings, inspection history, violations",
+    "status": "coming-soon",
+    "url": "https://ai.fmcsa.dot.gov/SMS/"
+  }
+]

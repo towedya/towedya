@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="TowedYa — A public data aggregator exposing predatory towing across the United States." />
+    <title>TowedYa | Predatory Towing Data Aggregator</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/src/style.css" />
+  </head>
+  <body>
+
+    <nav class="nav" id="nav">
+      <div class="nav-inner">
+        <a href="#" class="logo" id="nav-home">Towed<span>Ya</span></a>
+        <div class="nav-primary" id="nav-primary">
+          <a href="#" id="nav-map">Coverage Map</a>
+          <a href="#issue" id="nav-issue">The Issue</a>
+        </div>
+        <button class="nav-toggle" id="nav-toggle" aria-label="Toggle menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+      <div class="nav-sub hidden" id="nav-sub">
+        <div class="nav-sub-inner">
+          <div id="nav-state-badge" class="nav-state-badge hidden"></div>
+          <div class="nav-secondary" id="nav-secondary" aria-label="State sections">
+            <a href="#leaderboard" id="nav-leaderboard">BBB Leaderboard</a>
+            <a href="#rights" id="nav-rights">Your Rights</a>
+          </div>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Map landing -->
+    <section id="map" class="map-landing">
+      <div class="map-landing-inner">
+        <div class="map-landing-head">
+          <div class="map-eyebrow">Public Data Aggregator &middot; United States</div>
+          <h1>Predatory towing, <span class="hero-highlight">by state.</span></h1>
+          <p>Select a state to see data, cases, and your rights. All sources are public record.</p>
+        </div>
+        <div id="tile-map" class="tile-map"></div>
+        <div class="map-legend">
+          <div class="legend-item"><span class="legend-dot active"></span>Active — full dataset</div>
+          <div class="legend-item"><span class="legend-dot partial"></span>Regional — partial dataset</div>
+          <div class="legend-item"><span class="legend-dot tracking"></span>Tracking — monitoring</div>
+          <div class="legend-item"><span class="legend-dot coming-soon"></span>Coming soon</div>
+          <span class="legend-disclaimer">This site does not collect user-submitted reports.</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- National leaderboard — aggregated from all live state datasets -->
+    <section id="national-leaderboard" class="section">
+      <div class="section-inner">
+        <div class="section-label">National Top Operators</div>
+        <h2>Most-complained-about towing operators, nationwide.</h2>
+        <p class="section-sub">Ranked by verified BBB complaints, aggregated across every state we currently track. Click a row to view the company's BBB profile. Click a state to drill into its full dataset.</p>
+        <div class="national-controls">
+          <label class="national-pagesize">
+            Show
+            <select id="national-page-size">
+              <option value="10" selected>Top 10</option>
+              <option value="25">Top 25</option>
+              <option value="50">Top 50</option>
+              <option value="100">Top 100</option>
+            </select>
+            per page
+          </label>
+          <div id="national-pagination" class="national-pagination"></div>
+        </div>
+        <div id="national-leaderboard-list" class="leaderboard-list"></div>
+      </div>
+    </section>
+
+    <!-- State header: shown above stats when a state is selected -->
+    <section id="state-context" class="section state-context-bar hidden">
+      <div class="section-inner">
+        <div id="state-header-content"></div>
+      </div>
+    </section>
+
+    <!-- Stats bar: updates per selected state -->
+    <section class="stats-bar">
+      <div id="stats-container" class="stats-inner"></div>
+    </section>
+
+    <!-- The Issue page view -->
+    <div id="issue-view" class="hidden">
+      <section class="section issue-hero">
+        <div class="section-inner">
+          <div class="section-label">The Issue</div>
+          <h1 class="issue-title">Predatory towing is a business model.</h1>
+          <p class="section-sub issue-lead">No federal database tracks it. Enforcement is local, inconsistent, and easily captured by the industry it's meant to regulate. This site aggregates what's already public.</p>
+        </div>
+      </section>
+
+      <section class="section section-alt">
+        <div class="section-inner">
+          <div class="section-label">The Pattern</div>
+          <h2>How it works on the ground.</h2>
+          <div class="problem-grid">
+            <div class="problem-text">
+              <p>Predatory towing is not an accident — it's a business model. Towing companies and property managers target low-income renters, working-class tenants, and college students: the people least able to afford exorbitant fees and least likely to have the resources to fight back.</p>
+              <p>They exploit confusing signage, aggressive enforcement, and opaque contracts. When tenants complain, management points to the towing company. The towing company blames management. The system is designed to be unaccountable.</p>
+              <p>No federal agency tracks nonconsensual towing complaints. No national database exists. Enforcement is local, inconsistent, and easily captured by the industry it's meant to regulate.</p>
+            </div>
+            <div class="problem-callouts">
+              <div class="callout-item">
+                <span class="callout-icon">⚖️</span>
+                <div>
+                  <strong>No federal oversight</strong>
+                  <p>No national complaint database exists. Local enforcement varies wildly by jurisdiction.</p>
+                </div>
+              </div>
+              <div class="callout-item">
+                <span class="callout-icon">🏢</span>
+                <div>
+                  <strong>Kickback relationships</strong>
+                  <p>Property managers receive revenue from towing companies, creating perverse incentives to over-tow.</p>
+                </div>
+              </div>
+              <div class="callout-item">
+                <span class="callout-icon">🎓</span>
+                <div>
+                  <strong>University targeting</strong>
+                  <p>Students near campuses face disproportionate enforcement, especially during high-traffic events.</p>
+                </div>
+              </div>
+              <div class="callout-item">
+                <span class="callout-icon">💸</span>
+                <div>
+                  <strong>Storage fee trap</strong>
+                  <p>Fees accumulate daily — often $30–75/day. Many people can't retrieve their vehicle before debt exceeds its value.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section-alt">
+        <div class="section-inner">
+          <div class="section-label">Landmark Cases</div>
+          <h2>Legal actions that defined the issue.</h2>
+          <p class="section-sub">Federal class actions under 42 U.S.C. § 1983 are increasingly used to challenge predatory towing. Court records — federal and state — are among the most reliable public sources for documenting systemic abuse.</p>
+          <div id="cases-grid" class="cases-grid"></div>
+        </div>
+      </section>
+    </div><!-- /issue-view -->
+
+    <!-- State detail: swaps content based on selected state -->
+    <div id="state-detail" class="hidden">
+
+      <!-- Active state content (KY) -->
+      <div id="active-content">
+
+        <section id="leaderboard" class="section">
+          <div class="section-inner">
+            <div class="section-label">BBB Dispute Leaderboard</div>
+            <h2 id="leaderboard-title">Towing companies, ranked by BBB complaints.</h2>
+            <p id="leaderboard-sub" class="section-sub">Sorted by verified BBB complaint count. Click a company to view its BBB profile.</p>
+            <div class="leaderboard-controls">
+              <div class="leaderboard-toolbar">
+                <input type="search" id="company-search" class="company-search" placeholder="Search company or property…" autocomplete="off">
+                <div class="lb-view-toggle" role="group" aria-label="Leaderboard view">
+                  <button type="button" class="lb-view-btn" data-lb-view="table" aria-pressed="false">Table</button>
+                  <button type="button" class="lb-view-btn" data-lb-view="grid" aria-pressed="false">Grid</button>
+                </div>
+              </div>
+              <div class="filter-group">
+                <span class="filter-label">Campus</span>
+                <div id="campus-filter-bar" class="filter-bar"></div>
+              </div>
+              <div class="filter-group">
+                <span class="filter-label">City</span>
+                <div id="filter-bar" class="filter-bar"></div>
+              </div>
+            </div>
+            <div id="lb-summary" class="lb-summary hidden"></div>
+            <div id="shame-grid" class="lb-cards"></div>
+            <aside class="lb-disclaimer" id="lb-disclaimer" aria-label="Data disclaimer"></aside>
+          </div>
+        </section>
+
+        <section class="section section-alt hidden" id="analytics-section" aria-hidden="true">
+          <div class="section-inner">
+            <div class="section-label">Trend Analysis</div>
+            <h2>Complaint volume, visualized.</h2>
+            <p class="section-sub">City and monthly breakdowns will appear here once municipal and AG data are synced alongside BBB.</p>
+            <div class="chart-wrap">
+              <div id="chart" class="chart"></div>
+              <div id="city-breakdown" class="city-breakdown"></div>
+            </div>
+          </div>
+        </section>
+
+        <section id="rights" class="section">
+          <div class="section-inner">
+            <div class="section-label">Consumer Rights</div>
+            <h2 id="rights-title">Know your rights.</h2>
+            <div id="accordion" class="accordion"></div>
+          </div>
+        </section>
+
+      </div><!-- /active-content -->
+
+      <!-- Tracking / Coming-soon placeholder -->
+      <div id="placeholder-content" class="hidden">
+        <section class="section">
+          <div class="section-inner">
+            <div id="placeholder-inner"></div>
+          </div>
+        </section>
+
+        <section class="section section-alt">
+          <div class="section-inner">
+            <div class="section-label">Methodology</div>
+            <h2>Where the data will come from.</h2>
+            <p class="section-sub">These national public sources apply to every state. As we expand coverage, we pull data from each of these for the target state.</p>
+            <div id="sources-grid-placeholder" class="sources-grid"></div>
+          </div>
+        </section>
+      </div><!-- /placeholder-content -->
+
+    </div><!-- /state-detail -->
+
+    <footer class="footer">
+      <div class="footer-inner">
+        <div class="footer-brand">
+          <div class="logo footer-logo">Towed<span>Ya</span></div>
+          <p>A public data aggregator for predatory towing accountability. Live in Kentucky and Texas Rio Grande Valley — expanding everywhere.</p>
+        </div>
+        <div class="footer-meta">
+          <p>&copy; 2026 TowedYa. All data aggregated from public sources.</p>
+          <p class="disclaimer">This site does not constitute legal advice. All identifications are based on public records. This is a data aggregation and consumer advocacy resource only.</p>
+        </div>
+      </div>
+    </footer>
+
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>

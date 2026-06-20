@@ -1,0 +1,214 @@
+[
+  {
+    "id": 1,
+    "city": "Lexington",
+    "state": "KY",
+    "towingCompany": "Metro Towing LLC",
+    "complaints": 21,
+    "bbbRating": "B+",
+    "avgFee": null,
+    "lawsuitFiled": false,
+    "lawsuitStatus": null,
+    "notes": "BBB rating: B+. Accredited. Complaints describe enforcement near UK campus, rental car disputes, and confusing signage at commercial properties.",
+    "bbbUrl": "https://www.bbb.org/us/ky/lexington/profile/towing-company/metro-towing-0402-4000455",
+    "source": "BBB — verified June 2026",
+    "campuses": [
+      "UK"
+    ],
+    "affiliations": [
+      {
+        "name": "UK campus area commercial lots",
+        "type": "area",
+        "evidence": "bbb-complaint",
+        "campus": "UK",
+        "status": "reported"
+      }
+    ],
+    "tags": [
+      "university"
+    ]
+  },
+  {
+    "id": 7,
+    "city": "Louisville",
+    "state": "KY",
+    "towingCompany": "Pinky’s Towing LLC",
+    "complaints": 13,
+    "bbbRating": "F",
+    "avgFee": null,
+    "lawsuitFiled": false,
+    "lawsuitStatus": null,
+    "notes": "BBB rating: F. Not accredited. 13 complaints on file; failed to respond to 4. Reviews cite aggressive apartment-complex towing and cash-only demands near student housing.",
+    "bbbUrl": "https://www.bbb.org/us/ky/louisville/profile/towing-company/pinkys-towing-llc-0402-235915785",
+    "source": "BBB — verified June 2026",
+    "campuses": [
+      "UofL"
+    ],
+    "affiliations": [
+      {
+        "name": "Louisville apartment complexes (multiple)",
+        "type": "property",
+        "evidence": "bbb-review",
+        "campus": "UofL",
+        "status": "reported",
+        "note": "BBB reviews cite off-street complex enforcement — confirm per property via signage"
+      }
+    ],
+    "tags": [
+      "university"
+    ]
+  },
+  {
+    "id": 2,
+    "city": "Louisville",
+    "state": "KY",
+    "towingCompany": "Dave's Towing Service",
+    "complaints": 8,
+    "bbbRating": "A-",
+    "avgFee": null,
+    "lawsuitFiled": true,
+    "lawsuitStatus": "Class action certified — O'Loughlin et al. v. Dave's Towing, No. 17-CI-5454",
+    "notes": "BBB rating: A-. 8 complaints on file. Certified class action in Jefferson Circuit Court covering June 2012–November 2021. Violations: towing without proper authorization, refusing credit card payments, failing to notify law enforcement.",
+    "bbbUrl": "https://www.bbb.org/us/ky/louisville/profile/towing-company/daves-towing-service-storage-0402-6006978",
+    "source": "BBB — verified June 2026",
+    "campuses": [
+      "UofL"
+    ],
+    "affiliations": [
+      {
+        "name": "Jefferson County private parking facilities",
+        "type": "area",
+        "evidence": "court",
+        "campus": "UofL",
+        "status": "verified",
+        "note": "Class action covers Louisville-area nonconsensual tows 2012–2021"
+      }
+    ],
+    "tags": [
+      "class-action",
+      "university"
+    ]
+  },
+  {
+    "id": 3,
+    "city": "Lexington",
+    "state": "KY",
+    "towingCompany": "A-1 Winchester Towing & Repair",
+    "complaints": 5,
+    "bbbRating": "A",
+    "avgFee": null,
+    "lawsuitFiled": false,
+    "lawsuitStatus": null,
+    "notes": "BBB rating: A. 9 customer reviews on file. Serves Winchester and Lexington metro.",
+    "bbbUrl": "https://www.bbb.org/us/ky/lexington/profile/towing-company/a-1-winchester-towing-repair-0402-235910506",
+    "source": "BBB — verified June 2026",
+    "campuses": [
+      "UK"
+    ],
+    "tags": []
+  },
+  {
+    "id": 4,
+    "city": "Bowling Green",
+    "state": "KY",
+    "towingCompany": "Fountain Square Towing",
+    "complaints": 4,
+    "bbbRating": "F",
+    "avgFee": null,
+    "lawsuitFiled": true,
+    "lawsuitStatus": "Active — suing City of Bowling Green over fee cap ordinance BG2026-3",
+    "notes": "BBB rating: F. Not accredited. Company owned by former city commissioner. City passed unanimous ordinance capping tow fee at $125 — company sued claiming unconstitutional. Federal claims dismissed; state claims pending in Warren Circuit Court.",
+    "bbbUrl": "https://www.bbb.org/us/ky/bowling-green/profile/towing-company/fountain-square-towing--0402-235915008",
+    "source": "BBB — verified June 2026",
+    "campuses": [
+      "WKU"
+    ],
+    "affiliations": [
+      {
+        "name": "Bowling Green private lots (city-wide)",
+        "type": "area",
+        "evidence": "court",
+        "campus": "WKU",
+        "status": "verified",
+        "note": "Municipal fee-cap dispute confirms active private-property towing in BG"
+      }
+    ],
+    "tags": [
+      "lawsuit",
+      "political-connections",
+      "university"
+    ]
+  },
+  {
+    "id": 8,
+    "city": "Louisville",
+    "state": "KY",
+    "towingCompany": "Curtis Roadside, LLC",
+    "complaints": 3,
+    "bbbRating": "unrated",
+    "avgFee": null,
+    "lawsuitFiled": false,
+    "lawsuitStatus": null,
+    "notes": "BBB rating: unrated. 3 complaints on file. Also operates as Curtis Roadside and Towing with multiple Louisville locations.",
+    "bbbUrl": "https://www.bbb.org/us/ky/louisville/profile/towing-company/curtis-roadside-llc-0402-159165928",
+    "source": "BBB — verified June 2026",
+    "campuses": [
+      "UofL"
+    ],
+    "tags": []
+  },
+  {
+    "id": 5,
+    "city": "Louisville",
+    "state": "KY",
+    "towingCompany": "A & G Towing & Recovery LLC",
+    "complaints": 1,
+    "bbbRating": "A+",
+    "avgFee": null,
+    "lawsuitFiled": false,
+    "lawsuitStatus": null,
+    "notes": "BBB rating: A+. 1 complaint on file alleging driver conduct. Towing and repo services across Kentucky and southern Indiana.",
+    "bbbUrl": "https://www.bbb.org/us/ky/louisville/profile/towing-company/a-g-towing-recovery-llc-0402-159146342",
+    "source": "BBB — verified June 2026",
+    "campuses": [
+      "UofL"
+    ],
+    "tags": []
+  },
+  {
+    "id": 9,
+    "city": "Louisville",
+    "state": "KY",
+    "towingCompany": "Jet Towing LLC",
+    "complaints": 0,
+    "bbbRating": "unrated",
+    "avgFee": null,
+    "lawsuitFiled": false,
+    "lawsuitStatus": null,
+    "notes": "BBB rating: unrated. No formal complaints in the 3-year window. Customer reviews on file. Two Louisville-area locations.",
+    "bbbUrl": "https://www.bbb.org/us/ky/louisville/profile/towing-company/jet-towing-llc-0402-159155632",
+    "source": "BBB — verified June 2026",
+    "campuses": [
+      "UofL"
+    ],
+    "tags": []
+  },
+  {
+    "id": 6,
+    "city": "Bowling Green",
+    "state": "KY",
+    "towingCompany": "Burton's Towing",
+    "complaints": 0,
+    "bbbRating": "A+",
+    "avgFee": null,
+    "lawsuitFiled": false,
+    "lawsuitStatus": null,
+    "notes": "BBB rating: A+. Accredited. No complaints on file.",
+    "bbbUrl": "https://www.bbb.org/us/ky/bowling-green/profile/towing-company/burtons-towing-0402-159153093",
+    "source": "BBB — verified June 2026",
+    "campuses": [
+      "WKU"
+    ],
+    "tags": []
+  }
+]

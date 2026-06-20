@@ -1,0 +1,18 @@
+{
+  "name": "towedya",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "sync:bbb": "node --env-file=.env scripts/sync-bbb.js",
+    "discover:tdlr": "node scripts/discover-tdlr.js",
+    "discover:bbb": "node --env-file=.env scripts/discover-bbb.js",
+    "mine:affiliations": "node --env-file=.env scripts/mine-affiliations.js"
+  },
+  "devDependencies": {
+    "vite": "^8.0.12"
+  }
+}

@@ -1,0 +1,124 @@
+{
+  "region": "Rio Grande Valley",
+  "leaderboardTitle": "Rio Grande Valley towing companies, ranked by BBB complaints.",
+  "leaderboardSub": "Covering McAllen, Edinburg, Harlingen, Pharr, San Benito, and Donna. Filter by UTRGV or STC campus area. Houston and Dallas not yet included.",
+  "rightsTitle": "Know your rights in Texas.",
+  "problemStats": [
+    {
+      "value": 8,
+      "suffix": "",
+      "prefix": "",
+      "label": "RGV Companies",
+      "detail": "Towing operators with verified BBB profiles in the Valley"
+    },
+    {
+      "value": 7,
+      "suffix": "",
+      "prefix": "",
+      "label": "BBB Complaints",
+      "detail": "Total across tracked RGV companies — synced June 2026"
+    },
+    {
+      "value": 5,
+      "suffix": "",
+      "prefix": "",
+      "label": "Campus Markets",
+      "detail": "UTRGV and STC campus areas tagged"
+    },
+    {
+      "value": 14,
+      "suffix": " days",
+      "prefix": "",
+      "label": "Tow Hearing Deadline",
+      "detail": "Request a justice court hearing within 14 days of the tow (TX Occ. Code §2308.456)"
+    }
+  ],
+  "rightsData": [
+    {
+      "id": "rights-tx",
+      "title": "Texas Towing Laws (Occupations Code Ch. 2308)",
+      "icon": "🏠",
+      "content": "<div class=\"rights-highlight\">\n      <p><strong>Texas regulates nonconsensual towing through TDLR.</strong> Key rights for Rio Grande Valley residents:</p>\n    </div>\n    <ul>\n      <li><strong>Tow hearing — 14 days:</strong> If your vehicle was towed without consent, you can request a hearing at any Justice of the Peace court in the county where the tow occurred. You must file <strong>within 14 days</strong> (excluding weekends and holidays).</li>\n      <li><strong>Signage requirements:</strong> Parking facilities must post signs prohibiting unauthorized parking. Signs must meet TDLR size, color, and lettering requirements (§2308.301–2308.305).</li>\n      <li><strong>Payment methods:</strong> Vehicle storage facilities must accept multiple payment types — not cash only. Credit cards, debit cards, and electronic checks are required options.</li>\n      <li><strong>Tow ticket:</strong> The towing company must provide a tow ticket with the licensed company name, phone number, TDLR registration number, and operator license number.</li>\n      <li><strong>Fee schedule:</strong> Towing companies must provide their nonconsent fee schedule to storage facilities and to the public upon request.</li>\n      <li><strong>Vehicle protection:</strong> Storage facilities must protect your vehicle (tarp, shrink wrap, or similar) while in their possession.</li>\n      <li><strong>Law enforcement notification:</strong> Towing companies must notify law enforcement within 2 hours of a nonconsensual tow from private property.</li>\n      <li><strong>Personal property:</strong> You have the right to retrieve personal belongings from your vehicle.</li>\n    </ul>\n    <div class=\"rights-actions\">\n      <p><strong>File a complaint:</strong></p>\n      <ul>\n        <li><a href=\"https://www.tdlr.texas.gov/Complaints/\" target=\"_blank\" rel=\"noopener\">TDLR Online Complaints</a> — Tow companies, operators, and storage facilities</li>\n        <li><a href=\"https://www.texasattorneygeneral.gov/consumer-protection/file-consumer-complaint\" target=\"_blank\" rel=\"noopener\">Texas Attorney General</a> — Consumer complaint form</li>\n        <li><strong>Hidalgo County JP Courts:</strong> For McAllen, Edinburg, Pharr — file tow hearing request at your precinct</li>\n        <li><strong>Cameron County JP Courts:</strong> For Harlingen, Brownsville, San Benito — file tow hearing request at your precinct</li>\n      </ul>\n    </div>"
+    },
+    {
+      "id": "rights-towed",
+      "title": "What to do when your car is towed",
+      "icon": "🚗",
+      "content": "<ul>\n      <li><strong>Stay calm and document everything.</strong> Take photos of the location, any signage (or lack thereof), and your parking spot before leaving the scene.</li>\n      <li><strong>Call the local police non-emergency line</strong> to confirm your vehicle was towed (not stolen) and get the towing company's name and lot address.</li>\n      <li><strong>Know the clock is ticking.</strong> In Texas you have <strong>14 days</strong> to request a tow hearing. Storage fees also accumulate daily.</li>\n      <li><strong>Request an itemized receipt</strong> showing tow fee, storage fees, and any other charges. This is your legal right.</li>\n      <li><strong>Pay under protest.</strong> Write \"PAID UNDER PROTEST\" on your receipt. This preserves your right to dispute the charges later.</li>\n      <li><strong>Photograph the tow lot</strong> — the condition of your vehicle, the posted rate sheet, and any damage.</li>\n      <li><strong>Do NOT sign anything</strong> that waives your right to dispute the tow or file a complaint.</li>\n      <li><strong>In Texas:</strong> Storage facilities must accept credit/debit cards — not cash only. Document any refusal.</li>\n    </ul>"
+    },
+    {
+      "id": "rights-dispute",
+      "title": "How to dispute a tow",
+      "icon": "📝",
+      "content": "<ul>\n      <li><strong>Request a tow hearing immediately.</strong> In Texas you have only <strong>14 days</strong> to file at a Justice of the Peace court in the county where the tow happened. This deadline is strict.</li>\n      <li><strong>File with TDLR</strong> — <a href=\"https://www.tdlr.texas.gov/Complaints/\" target=\"_blank\" rel=\"noopener\">tdlr.texas.gov/Complaints</a>. This is separate from the court hearing — do both.</li>\n      <li><strong>File with the Better Business Bureau</strong> — <a href=\"https://www.bbb.org/file-a-complaint\" target=\"_blank\" rel=\"noopener\">bbb.org/file-a-complaint</a>. Creates a public record.</li>\n      <li><strong>Contact the property owner/manager</strong> — they authorized the tow and may share liability.</li>\n      <li><strong>Document everything:</strong> photos of signage (or lack thereof), your parking spot, the tow lot, and all receipts.</li>\n      <li><strong>Pay under protest</strong> and preserve your right to dispute charges at the tow hearing.</li>\n      <li><strong>Verify the towing company's TDLR license</strong> — <a href=\"https://www.tdlr.texas.gov/LicenseSearch/\" target=\"_blank\" rel=\"noopener\">tdlr.texas.gov/LicenseSearch</a>.</li>\n    </ul>"
+    },
+    {
+      "id": "rights-illegal",
+      "title": "When a tow may be illegal",
+      "icon": "⚖️",
+      "content": "<ul>\n      <li><strong>No signage or non-compliant signage.</strong> Texas requires specific sign dimensions, colors, and content (§2308.301). Inadequate signage may invalidate the tow.</li>\n      <li><strong>Cash-only payment demanded.</strong> Texas storage facilities must offer credit/debit and electronic payment options.</li>\n      <li><strong>No tow ticket provided.</strong> You are entitled to a tow ticket with company name, TDLR numbers, and fee information.</li>\n      <li><strong>No law enforcement notification within 2 hours</strong> of a private-property tow.</li>\n      <li><strong>Vehicle not protected</strong> while in storage (no tarp or cover).</li>\n      <li><strong>Excessive or undisclosed fees.</strong> Request the filed fee schedule — companies must provide it on request.</li>\n      <li><strong>Retaliatory or discriminatory towing.</strong> Selective enforcement may violate fair housing or lease terms.</li>\n    </ul>"
+    },
+    {
+      "id": "rights-complaints",
+      "title": "Where to file complaints",
+      "icon": "📢",
+      "content": "<ul>\n      <li><strong>TDLR (primary regulator)</strong> — <a href=\"https://www.tdlr.texas.gov/Complaints/\" target=\"_blank\" rel=\"noopener\">tdlr.texas.gov/Complaints</a></li>\n      <li><strong>Texas Attorney General</strong> — <a href=\"https://www.texasattorneygeneral.gov/consumer-protection/file-consumer-complaint\" target=\"_blank\" rel=\"noopener\">texasattorneygeneral.gov</a></li>\n      <li><strong>Better Business Bureau</strong> — <a href=\"https://www.bbb.org/file-a-complaint\" target=\"_blank\" rel=\"noopener\">bbb.org/file-a-complaint</a></li>\n      <li><strong>Justice of the Peace Court</strong> — Tow hearing request in Hidalgo or Cameron County (14-day deadline)</li>\n      <li><strong>CFPB</strong> — <a href=\"https://www.consumerfinance.gov/complaint/\" target=\"_blank\" rel=\"noopener\">consumerfinance.gov/complaint</a> (repo/auto-loan towing only)</li>\n      <li><strong>FTC</strong> — <a href=\"https://reportfraud.ftc.gov/\" target=\"_blank\" rel=\"noopener\">reportfraud.ftc.gov</a></li>\n    </ul>"
+    }
+  ],
+  "dataSources": [
+    {
+      "id": "bbb",
+      "name": "Better Business Bureau",
+      "icon": "📋",
+      "description": "Primary source for complaint counts, ratings, and resolution status. All leaderboard numbers are pulled directly from BBB via API.",
+      "dataProvided": "Complaint counts, BBB rating (A+ to F), resolution status, customer reviews",
+      "status": "active",
+      "url": "https://www.bbb.org/search"
+    },
+    {
+      "id": "courtlistener",
+      "name": "CourtListener / RECAP",
+      "icon": "⚖️",
+      "description": "Free federal court record archive. Used to verify class action filings and case numbers referenced in the leaderboard.",
+      "dataProvided": "Federal lawsuit filings, case numbers, class action status, settlement records",
+      "status": "active",
+      "url": "https://www.courtlistener.com/"
+    },
+    {
+      "id": "cfpb",
+      "name": "CFPB Complaint Database",
+      "icon": "🏛️",
+      "description": "Federal complaint database covering financial products. Towing companies are not regulated by CFPB — this source tracks complaints where towing is mentioned in auto-loan or repossession narratives only.",
+      "dataProvided": "Complaint narratives referencing towing (indirect — financial products only)",
+      "status": "limited",
+      "url": "https://consumerfinance.gov/data-research/consumer-complaints/"
+    },
+    {
+      "id": "fmcsa",
+      "name": "FMCSA SaferWeb",
+      "icon": "🚛",
+      "description": "Federal Motor Carrier Safety Administration carrier lookup. Useful for verifying towing company registration status and safety violations.",
+      "dataProvided": "Carrier registration, safety ratings, inspection history, violations",
+      "status": "coming-soon",
+      "url": "https://ai.fmcsa.dot.gov/SMS/"
+    },
+    {
+      "id": "tdlr",
+      "name": "Texas TDLR",
+      "icon": "🪪",
+      "description": "Texas Department of Licensing and Regulation oversees all tow truck operators and vehicle storage facilities in Texas. Primary regulator for nonconsensual towing complaints and license verification.",
+      "dataProvided": "License status, complaint filings, tow hearing rules, consumer rights",
+      "status": "active",
+      "url": "https://www.tdlr.texas.gov/towing/"
+    },
+    {
+      "id": "tx-ag",
+      "name": "Texas Attorney General",
+      "icon": "📜",
+      "description": "Consumer Protection Division handles deceptive trade practice complaints, including towing fee disputes and property manager kickback schemes.",
+      "dataProvided": "Consumer complaints, enforcement actions",
+      "status": "active",
+      "url": "https://www.texasattorneygeneral.gov/consumer-protection"
+    }
+  ]
+}

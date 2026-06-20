@@ -1,0 +1,50 @@
+[
+  {
+    "month": "Jan",
+    "complaints": 14
+  },
+  {
+    "month": "Feb",
+    "complaints": 19
+  },
+  {
+    "month": "Mar",
+    "complaints": 27
+  },
+  {
+    "month": "Apr",
+    "complaints": 34
+  },
+  {
+    "month": "May",
+    "complaints": 25
+  },
+  {
+    "month": "Jun",
+    "complaints": 41
+  },
+  {
+    "month": "Jul",
+    "complaints": 48
+  },
+  {
+    "month": "Aug",
+    "complaints": 56
+  },
+  {
+    "month": "Sep",
+    "complaints": 44
+  },
+  {
+    "month": "Oct",
+    "complaints": 37
+  },
+  {
+    "month": "Nov",
+    "complaints": 29
+  },
+  {
+    "month": "Dec",
+    "complaints": 21
+  }
+]

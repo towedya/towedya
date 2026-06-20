@@ -1,0 +1,271 @@
+[
+  {
+    "code": "AK",
+    "name": "Alaska",
+    "status": "coming-soon"
+  },
+  {
+    "code": "AL",
+    "name": "Alabama",
+    "status": "coming-soon"
+  },
+  {
+    "code": "AR",
+    "name": "Arkansas",
+    "status": "coming-soon"
+  },
+  {
+    "code": "AZ",
+    "name": "Arizona",
+    "status": "tracking",
+    "note": "Phoenix HOA-contracted towing patterns flagged in consumer databases."
+  },
+  {
+    "code": "CA",
+    "name": "California",
+    "status": "tracking",
+    "note": "LA and Bay Area have significant predatory towing complaint volume in CFPB data."
+  },
+  {
+    "code": "CO",
+    "name": "Colorado",
+    "status": "tracking",
+    "note": "Denver metro reports high complaint density in municipal open data."
+  },
+  {
+    "code": "CT",
+    "name": "Connecticut",
+    "status": "coming-soon"
+  },
+  {
+    "code": "DC",
+    "name": "Washington D.C.",
+    "status": "tracking",
+    "note": "D.C. has documented issues with permit parking enforcement and private-lot towing."
+  },
+  {
+    "code": "DE",
+    "name": "Delaware",
+    "status": "coming-soon"
+  },
+  {
+    "code": "FL",
+    "name": "Florida",
+    "status": "tracking",
+    "note": "Miami and Orlando flagged for aggressive student-area and tourist-area enforcement."
+  },
+  {
+    "code": "GA",
+    "name": "Georgia",
+    "status": "tracking",
+    "note": "Atlanta metro has active consumer complaints on file with the GA AG."
+  },
+  {
+    "code": "HI",
+    "name": "Hawaii",
+    "status": "coming-soon"
+  },
+  {
+    "code": "IA",
+    "name": "Iowa",
+    "status": "coming-soon"
+  },
+  {
+    "code": "ID",
+    "name": "Idaho",
+    "status": "coming-soon"
+  },
+  {
+    "code": "IL",
+    "name": "Illinois",
+    "status": "tracking",
+    "note": "Chicago has documented nonconsensual towing ordinance violations on public record."
+  },
+  {
+    "code": "IN",
+    "name": "Indiana",
+    "status": "coming-soon"
+  },
+  {
+    "code": "KS",
+    "name": "Kansas",
+    "status": "coming-soon"
+  },
+  {
+    "code": "KY",
+    "name": "Kentucky",
+    "status": "active"
+  },
+  {
+    "code": "LA",
+    "name": "Louisiana",
+    "status": "coming-soon"
+  },
+  {
+    "code": "MA",
+    "name": "Massachusetts",
+    "status": "tracking",
+    "note": "Boston student housing enforcement and towing controversies well-documented."
+  },
+  {
+    "code": "MD",
+    "name": "Maryland",
+    "status": "coming-soon"
+  },
+  {
+    "code": "ME",
+    "name": "Maine",
+    "status": "coming-soon"
+  },
+  {
+    "code": "MI",
+    "name": "Michigan",
+    "status": "coming-soon"
+  },
+  {
+    "code": "MN",
+    "name": "Minnesota",
+    "status": "coming-soon"
+  },
+  {
+    "code": "MO",
+    "name": "Missouri",
+    "status": "coming-soon"
+  },
+  {
+    "code": "MS",
+    "name": "Mississippi",
+    "status": "coming-soon"
+  },
+  {
+    "code": "MT",
+    "name": "Montana",
+    "status": "coming-soon"
+  },
+  {
+    "code": "NC",
+    "name": "North Carolina",
+    "status": "coming-soon"
+  },
+  {
+    "code": "ND",
+    "name": "North Dakota",
+    "status": "coming-soon"
+  },
+  {
+    "code": "NE",
+    "name": "Nebraska",
+    "status": "coming-soon"
+  },
+  {
+    "code": "NH",
+    "name": "New Hampshire",
+    "status": "coming-soon"
+  },
+  {
+    "code": "NJ",
+    "name": "New Jersey",
+    "status": "coming-soon"
+  },
+  {
+    "code": "NM",
+    "name": "New Mexico",
+    "status": "coming-soon"
+  },
+  {
+    "code": "NV",
+    "name": "Nevada",
+    "status": "tracking",
+    "note": "Las Vegas resort-area and strip towing complaints documented in BBB and CFPB."
+  },
+  {
+    "code": "NY",
+    "name": "New York",
+    "status": "tracking",
+    "note": "NYC has a dedicated towing oversight program with public complaint data available."
+  },
+  {
+    "code": "OH",
+    "name": "Ohio",
+    "status": "coming-soon"
+  },
+  {
+    "code": "OK",
+    "name": "Oklahoma",
+    "status": "coming-soon"
+  },
+  {
+    "code": "OR",
+    "name": "Oregon",
+    "status": "coming-soon"
+  },
+  {
+    "code": "PA",
+    "name": "Pennsylvania",
+    "status": "coming-soon"
+  },
+  {
+    "code": "RI",
+    "name": "Rhode Island",
+    "status": "coming-soon"
+  },
+  {
+    "code": "SC",
+    "name": "South Carolina",
+    "status": "coming-soon"
+  },
+  {
+    "code": "SD",
+    "name": "South Dakota",
+    "status": "coming-soon"
+  },
+  {
+    "code": "TN",
+    "name": "Tennessee",
+    "status": "tracking",
+    "note": "Nashville entertainment district towing patterns documented in court records."
+  },
+  {
+    "code": "TX",
+    "name": "Texas",
+    "status": "partial",
+    "region": "Rio Grande Valley",
+    "outOfScope": "Houston/Dallas not included"
+  },
+  {
+    "code": "UT",
+    "name": "Utah",
+    "status": "coming-soon"
+  },
+  {
+    "code": "VA",
+    "name": "Virginia",
+    "status": "coming-soon"
+  },
+  {
+    "code": "VT",
+    "name": "Vermont",
+    "status": "coming-soon"
+  },
+  {
+    "code": "WA",
+    "name": "Washington",
+    "status": "tracking",
+    "note": "Seattle has active consumer towing oversight and public complaint records."
+  },
+  {
+    "code": "WI",
+    "name": "Wisconsin",
+    "status": "coming-soon"
+  },
+  {
+    "code": "WV",
+    "name": "West Virginia",
+    "status": "coming-soon"
+  },
+  {
+    "code": "WY",
+    "name": "Wyoming",
+    "status": "coming-soon"
+  }
+]

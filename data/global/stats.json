@@ -1,0 +1,30 @@
+[
+  {
+    "value": 6,
+    "suffix": "",
+    "prefix": "",
+    "label": "Companies Tracked",
+    "detail": "Kentucky towing operators with verified BBB profiles"
+  },
+  {
+    "value": 37,
+    "suffix": "",
+    "prefix": "",
+    "label": "BBB Complaints",
+    "detail": "Total across tracked companies — synced June 2026"
+  },
+  {
+    "value": 2,
+    "suffix": "",
+    "prefix": "",
+    "label": "Active Litigation",
+    "detail": "Class actions and municipal fee-cap lawsuits on record"
+  },
+  {
+    "value": 0,
+    "suffix": "",
+    "prefix": "",
+    "label": "Federal Oversight",
+    "detail": "No national towing complaint database exists"
+  }
+]

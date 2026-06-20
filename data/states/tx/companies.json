@@ -1,0 +1,167 @@
+[
+  {
+    "id": 101,
+    "city": "Edinburg",
+    "state": "TX",
+    "region": "Rio Grande Valley",
+    "towingCompany": "JJ's Towing & Recovery",
+    "complaints": 4,
+    "bbbRating": "F",
+    "avgFee": null,
+    "lawsuitFiled": false,
+    "lawsuitStatus": null,
+    "notes": "BBB rating: F. Not accredited. 4 complaints on file; failed to respond to 2. Serves Edinburg and greater Hidalgo County.",
+    "bbbUrl": "https://www.bbb.org/us/tx/edinburg/profile/towing-company/jjs-towing-recovery-0915-90065537",
+    "source": "BBB — verified June 2026",
+    "campuses": [
+      "UTRGV-Edinburg"
+    ],
+    "affiliations": [],
+    "tags": [
+      "university"
+    ]
+  },
+  {
+    "id": 102,
+    "city": "Harlingen",
+    "state": "TX",
+    "region": "Rio Grande Valley",
+    "towingCompany": "Capital Towing LLC",
+    "complaints": 3,
+    "bbbRating": "F",
+    "avgFee": null,
+    "lawsuitFiled": false,
+    "lawsuitStatus": null,
+    "notes": "BBB rating: F. Not accredited. 3 complaints on file; failed to respond to 2. Reviews cite rude office staff and failure to address customer issues.",
+    "bbbUrl": "https://www.bbb.org/us/tx/harlingen/profile/towing-company/capital-towing-llc-0915-90053369",
+    "source": "BBB — verified June 2026",
+    "campuses": [
+      "UTRGV-Harlingen",
+      "STC"
+    ],
+    "tags": [
+      "university"
+    ]
+  },
+  {
+    "id": 103,
+    "city": "McAllen",
+    "state": "TX",
+    "region": "Rio Grande Valley",
+    "towingCompany": "Rrrapid Towing",
+    "complaints": 0,
+    "bbbRating": "unrated",
+    "avgFee": null,
+    "lawsuitFiled": false,
+    "lawsuitStatus": null,
+    "notes": "BBB rating: unrated. Not accredited. No complaints on file. BBB file opened July 2022.",
+    "bbbUrl": "https://www.bbb.org/us/tx/mcallen/profile/towing-company/rrrapid-towing-0915-90066358",
+    "source": "BBB — verified June 2026",
+    "campuses": [
+      "UTRGV-McAllen",
+      "STC"
+    ],
+    "tags": [
+      "university"
+    ]
+  },
+  {
+    "id": 104,
+    "city": "Harlingen",
+    "state": "TX",
+    "region": "Rio Grande Valley",
+    "towingCompany": "77 Towing",
+    "complaints": 0,
+    "bbbRating": "unrated",
+    "avgFee": null,
+    "lawsuitFiled": false,
+    "lawsuitStatus": null,
+    "notes": "BBB rating: unrated. Not accredited. No complaints on file. BBB file open since 2009.",
+    "bbbUrl": "https://www.bbb.org/us/tx/harlingen/profile/towing-company/77-towing-0915-90008581",
+    "source": "BBB — verified June 2026",
+    "campuses": [
+      "UTRGV-Harlingen"
+    ],
+    "tags": []
+  },
+  {
+    "id": 105,
+    "city": "Pharr",
+    "state": "TX",
+    "region": "Rio Grande Valley",
+    "towingCompany": "Ventura's Towing Service, Ltd",
+    "complaints": 0,
+    "bbbRating": "unrated",
+    "avgFee": null,
+    "lawsuitFiled": false,
+    "lawsuitStatus": null,
+    "notes": "BBB rating: unrated. Not accredited. Operates in Pharr and McAllen. Customer reviews on file; no formal BBB complaints in the 3-year window.",
+    "bbbUrl": "https://www.bbb.org/us/tx/pharr/profile/towing-company/venturas-towing-service-ltd-0915-90029119",
+    "source": "BBB — verified June 2026",
+    "campuses": [
+      "UTRGV-McAllen",
+      "UTRGV-Pharr"
+    ],
+    "tags": [
+      "university"
+    ]
+  },
+  {
+    "id": 106,
+    "city": "San Benito",
+    "state": "TX",
+    "region": "Rio Grande Valley",
+    "towingCompany": "Joe's Wrecker",
+    "complaints": 0,
+    "bbbRating": "unrated",
+    "avgFee": null,
+    "lawsuitFiled": false,
+    "lawsuitStatus": null,
+    "notes": "BBB rating: unrated. Not accredited. No complaints on file. Also provides minor auto repair services.",
+    "bbbUrl": "https://www.bbb.org/us/tx/san-benito/profile/towing-company/joes-wrecker-0915-58002582",
+    "source": "BBB — verified June 2026",
+    "campuses": [
+      "UTRGV-Brownsville"
+    ],
+    "tags": []
+  },
+  {
+    "id": 107,
+    "city": "Donna",
+    "state": "TX",
+    "region": "Rio Grande Valley",
+    "towingCompany": "Coronado Wrecking Storage,Used Parts Service & Auto Rescue",
+    "complaints": 0,
+    "bbbRating": "unrated",
+    "avgFee": null,
+    "lawsuitFiled": false,
+    "lawsuitStatus": null,
+    "notes": "BBB rating: unrated. Family-owned since 1991. No complaints on file. Provides flatbed towing and vehicle storage in western Hidalgo County.",
+    "bbbUrl": "https://www.bbb.org/us/tx/donna/profile/towing-company/coronado-wrecking-storageused-parts-service-auto-rescue-0915-72000256",
+    "source": "BBB — verified June 2026",
+    "campuses": [
+      "UTRGV-Edinburg"
+    ],
+    "tags": []
+  },
+  {
+    "id": 108,
+    "city": "Harlingen",
+    "state": "TX",
+    "region": "Rio Grande Valley",
+    "towingCompany": "LONE STAR RECOVERY",
+    "complaints": 0,
+    "bbbRating": "A+",
+    "avgFee": null,
+    "lawsuitFiled": false,
+    "lawsuitStatus": null,
+    "notes": "BBB rating: A+. Not accredited. No complaints on file. BBB file open since 2008. Serves Harlingen and Cameron County.",
+    "bbbUrl": "https://www.bbb.org/us/tx/harlingen/profile/towing-company/lone-star-recovery-0915-90005299",
+    "source": "BBB — verified June 2026",
+    "campuses": [
+      "UTRGV-Harlingen",
+      "STC"
+    ],
+    "tags": []
+  }
+]

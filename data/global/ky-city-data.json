@@ -1,0 +1,44 @@
+[
+  {
+    "city": "Lexington",
+    "complaints": 112,
+    "university": "UK",
+    "perCapita": 3.48
+  },
+  {
+    "city": "Louisville",
+    "complaints": 98,
+    "university": "UofL",
+    "perCapita": 1.55
+  },
+  {
+    "city": "Bowling Green",
+    "complaints": 57,
+    "university": "WKU",
+    "perCapita": 7.31
+  },
+  {
+    "city": "Covington",
+    "complaints": 28,
+    "university": "NKU (nearby)",
+    "perCapita": 6.83
+  },
+  {
+    "city": "Owensboro",
+    "complaints": 11,
+    "university": "—",
+    "perCapita": 1.83
+  },
+  {
+    "city": "Richmond",
+    "complaints": 18,
+    "university": "EKU",
+    "perCapita": 4.86
+  },
+  {
+    "city": "Highland Heights",
+    "complaints": 11,
+    "university": "NKU",
+    "perCapita": 15.71
+  }
+]

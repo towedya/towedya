@@ -1,0 +1,83 @@
+{
+  "region": null,
+  "leaderboardTitle": "Kentucky towing companies, ranked by BBB complaints.",
+  "leaderboardSub": "Sorted by verified BBB complaint count. Filter by campus to see operators near UK, UofL, or WKU. Click Details on any card for notes and BBB profile.",
+  "rightsTitle": "Know your rights in Kentucky.",
+  "problemStats": [
+    {
+      "value": 9,
+      "suffix": "",
+      "prefix": "",
+      "label": "Companies Tracked",
+      "detail": "Kentucky towing operators with verified BBB profiles"
+    },
+    {
+      "value": 55,
+      "suffix": "",
+      "prefix": "",
+      "label": "BBB Complaints",
+      "detail": "Total across tracked companies — synced June 2026"
+    },
+    {
+      "value": 3,
+      "suffix": "",
+      "prefix": "",
+      "label": "Campus Markets",
+      "detail": "UK · UofL · WKU — university-area operators tagged"
+    },
+    {
+      "value": 2,
+      "suffix": "",
+      "prefix": "",
+      "label": "Active Litigation",
+      "detail": "Class actions and municipal fee-cap lawsuits on record"
+    }
+  ],
+  "rightsData": [
+    {
+      "id": "rights-ky",
+      "title": "🔵 Kentucky Towing Laws (KRS 281.924–281.934)",
+      "icon": "🏠",
+      "content": "<div class=\"rights-highlight\">\n      <p><strong>Kentucky has specific towing consumer protection laws.</strong> Here's what every Kentuckian should know:</p>\n    </div>\n    <ul>\n      <li><strong>KRS 281.924 — Signage Requirements:</strong> Signs must clearly say \"tow-away zone\" and include the towing company's name, address, and contact information. Inadequate signage may make a tow illegal.</li>\n      <li><strong>KRS 281.930 — Payment & Access:</strong> Towing companies <strong>must accept cash, credit cards, and debit cards.</strong> They must be reachable by phone 24/7. Refusing credit cards is a violation.</li>\n      <li><strong>KRS 281.934 — No False Representation:</strong> Towing companies cannot falsely represent that they have law enforcement approval or authorization they don't actually have.</li>\n      <li><strong>Drop Fee:</strong> If you arrive before your vehicle leaves the property, the company must release it. The drop fee is <strong>capped at 50%</strong> of the tow charge.</li>\n      <li><strong>Personal Belongings:</strong> You have the right to <strong>retrieve personal belongings</strong> from your vehicle even if you cannot pay the tow/storage fees.</li>\n      <li><strong>Documentation Required:</strong> The towing company must <strong>photograph or video record the vehicle</strong> before towing it.</li>\n      <li><strong>Law Enforcement Notification:</strong> The company must <strong>notify law enforcement within 2 hours</strong> of the tow.</li>\n      <li><strong>Overcharge Refunds:</strong> If you were overcharged, the company must <strong>refund the excess within 30 days.</strong></li>\n      <li><strong>HB 493 (2025):</strong> New towing certificate requirement — companies must now be certified to operate.</li>\n    </ul>\n    <div class=\"rights-actions\">\n      <p><strong>File a complaint:</strong></p>\n      <ul>\n        <li><a href=\"https://www.ag.ky.gov\" target=\"_blank\" rel=\"noopener\">Kentucky Attorney General</a> — Consumer complaint form</li>\n        <li><strong>Lexington:</strong> Division of Consumer Protection — (859) 258-3163</li>\n        <li><strong>Louisville:</strong> Metro Government 311 service request</li>\n        <li><strong>Small Claims Court:</strong> File in District Court for claims up to $2,500. Filing fee ~$30–45. No lawyer needed.</li>\n      </ul>\n    </div>"
+    },
+    {
+      "id": "rights-towed",
+      "title": "What to do when your car is towed",
+      "icon": "🚗",
+      "content": "<ul>\n      <li><strong>Stay calm and document everything.</strong> Take photos of the location, any signage (or lack thereof), and your parking spot before leaving the scene.</li>\n      <li><strong>Call the local police non-emergency line</strong> to confirm your vehicle was towed (not stolen) and get the towing company's name and lot address.</li>\n      <li><strong>Know the clock is ticking.</strong> Storage fees accumulate daily ($30–75/day is common). Retrieve your vehicle as soon as possible.</li>\n      <li><strong>Request an itemized receipt</strong> showing tow fee, storage fees, and any other charges. This is your legal right.</li>\n      <li><strong>Pay under protest.</strong> Write \"PAID UNDER PROTEST\" on your receipt. This preserves your right to dispute the charges later.</li>\n      <li><strong>Photograph the tow lot</strong> — the condition of your vehicle, the posted rate sheet, and any damage.</li>\n      <li><strong>Do NOT sign anything</strong> that waives your right to dispute the tow or file a complaint.</li>\n      <li><strong>In Kentucky:</strong> They MUST accept credit/debit cards (KRS 281.930). If they refuse, document it — it's a violation.</li>\n    </ul>"
+    },
+    {
+      "id": "rights-dispute",
+      "title": "How to dispute a tow",
+      "icon": "📝",
+      "content": "<ul>\n      <li><strong>File a complaint with the towing company</strong> in writing (email or certified mail). Keep copies of everything.</li>\n      <li><strong>Contact the property owner/manager</strong> — they authorized the tow and may be liable if it was improper.</li>\n      <li><strong>File a complaint with your city or county.</strong> Many jurisdictions have towing complaint processes.</li>\n      <li><strong>File with the Better Business Bureau</strong> — <a href=\"https://www.bbb.org/file-a-complaint\" target=\"_blank\" rel=\"noopener\">bbb.org/file-a-complaint</a>. This creates a public record.</li>\n      <li><strong>Contact your State Attorney General's</strong> consumer protection division — <a href=\"https://www.ag.ky.gov\" target=\"_blank\" rel=\"noopener\">ag.ky.gov</a> for Kentucky.</li>\n      <li><strong>Consider small claims court.</strong> In Kentucky, file in District Court for claims up to $2,500. Filing fees are ~$30–45, and you don't need a lawyer.</li>\n      <li><strong>Document the pattern.</strong> If other tenants or customers were towed by the same company, organize collectively — patterns of abuse strengthen every individual case.</li>\n    </ul>"
+    },
+    {
+      "id": "rights-illegal",
+      "title": "When a tow may be illegal",
+      "icon": "⚖️",
+      "content": "<ul>\n      <li><strong>No signage or inadequate signage.</strong> In Kentucky (KRS 281.924), signs must clearly say \"tow-away zone\" with the company's contact info. Most states have similar requirements.</li>\n      <li><strong>You were present and the tow truck hadn't left.</strong> In Kentucky, the drop fee is capped at 50% of the tow charge. They must release your vehicle.</li>\n      <li><strong>Excessive fees.</strong> Bowling Green capped tows at $125 via Ordinance BG2026-3. Many jurisdictions have fee caps — check your local rules.</li>\n      <li><strong>Refused credit/debit cards.</strong> In Kentucky (KRS 281.930), towing companies MUST accept credit and debit cards. Refusal is a violation.</li>\n      <li><strong>No law enforcement notification.</strong> Kentucky requires notification within 2 hours. Failure to notify may invalidate the tow.</li>\n      <li><strong>No photo/video documentation.</strong> Kentucky requires the towing company to document the vehicle's condition before towing.</li>\n      <li><strong>Falsely claimed law enforcement authorization</strong> (KRS 281.934).</li>\n      <li><strong>Retaliatory towing.</strong> If you were towed after complaining to management, this may violate tenant protection laws.</li>\n      <li><strong>Discriminatory enforcement.</strong> If the property selectively tows certain vehicles or residents, this may violate fair housing laws.</li>\n    </ul>"
+    },
+    {
+      "id": "rights-complaints",
+      "title": "Where to file complaints",
+      "icon": "📢",
+      "content": "<ul>\n      <li><strong>Kentucky Attorney General</strong> — <a href=\"https://www.ag.ky.gov\" target=\"_blank\" rel=\"noopener\">ag.ky.gov</a> (consumer complaint form)</li>\n      <li><strong>Better Business Bureau</strong> — <a href=\"https://www.bbb.org/file-a-complaint\" target=\"_blank\" rel=\"noopener\">bbb.org/file-a-complaint</a></li>\n      <li><strong>Consumer Financial Protection Bureau (CFPB)</strong> — <a href=\"https://www.consumerfinance.gov/complaint/\" target=\"_blank\" rel=\"noopener\">consumerfinance.gov/complaint</a> (for repo/auto-loan towing)</li>\n      <li><strong>Federal Trade Commission (FTC)</strong> — <a href=\"https://reportfraud.ftc.gov/\" target=\"_blank\" rel=\"noopener\">reportfraud.ftc.gov</a></li>\n      <li><strong>Lexington Consumer Protection</strong> — (859) 258-3163</li>\n      <li><strong>Louisville Metro 311</strong> — File a service request</li>\n      <li><strong>KYeCourts</strong> — <a href=\"https://kycourts.gov\" target=\"_blank\" rel=\"noopener\">kycourts.gov</a> (small claims filings)</li>\n      <li><strong>CourtListener / RECAP</strong> — <a href=\"https://www.courtlistener.com/\" target=\"_blank\" rel=\"noopener\">courtlistener.com</a> (search for lawsuits against your towing company)</li>\n    </ul>"
+    }
+  ],
+  "cities": [
+    "Lexington",
+    "Louisville",
+    "Bowling Green",
+    "Owensboro",
+    "Covington",
+    "Florence",
+    "Richmond",
+    "Georgetown",
+    "Highland Heights",
+    "Frankfort",
+    "Nicholasville",
+    "Elizabethtown",
+    "Other"
+  ]
+}
